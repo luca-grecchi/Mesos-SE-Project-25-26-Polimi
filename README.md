@@ -2,14 +2,7 @@
 
 Implementation of the board game **Mesos** for the Software Engineering course, Politecnico di Milano, A.Y. 2025/2026.
 
-## 1. Group Members
-
-- Luca Grecchi
-- Vadym Kitsul
-- Diana Francesconi
-- Andrea Markvukaj
-
-## 2. Implemented Features
+## 1. Implemented Features
 
 ### Complete Game Rules
 The full rules of Mesos are implemented for **2–5 players**. The game lasts **10 rounds**, until the Tribù deck is exhausted. Each round consists of the following phases in sequence:
@@ -52,7 +45,7 @@ On restart, if a valid save exists, the server automatically enters **Recovery m
 ### Global Leaderboard (optional)
 The server supports a persistent global leaderboard on a **PostgreSQL** database. At the end of each game, final scores are saved and the leaderboard is shown to all players ordered by best score, separated by number of players. The feature is **optional**: if the database environment variables are not configured, the server starts normally without the leaderboard.
 
-## 3. Running the Project
+## 2. Running the Project
 
 ### Prerequisites
 - **Java 23** or higher (JARs are compiled with Java 23 target)
